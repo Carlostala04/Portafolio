@@ -38,7 +38,7 @@ export const projects = [
     problematicaKey: "projectsData.myFarmerProblematica",
     solucionKey: "projectsData.myFarmerSolucion",
     repository: "https://github.com/Carlostala04/My-Farmer.git",
-    preview: "https://who-is-that-pokemon-steel.vercel.app/",
+    preview: "#",
     technologies: [
       { name: "React", Icon: ReactIcon },
       { name: "CSS", Icon: CssIcon },
@@ -57,7 +57,7 @@ export const projects = [
     problematicaKey: "projectsData.whoIsThatPokemonProblematica",
     solucionKey: "projectsData.whoIsThatPokemonSolucion",
     repository: "https://github.com/Carlostala04/WhoIsThatPokemon.git",
-    preview: "#",
+    preview: "https://who-is-that-pokemon-steel.vercel.app/",
     technologies: [
       { name: "React", Icon: ReactIcon },
       { name: "JavaScript", Icon: JsIcon },
