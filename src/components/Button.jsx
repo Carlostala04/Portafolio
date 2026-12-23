@@ -1,6 +1,6 @@
 import "../styles/button.css";
 
-export default function Button({ title, Icon: icon, href, target, className, style }) {
+export default function Button({ title, Icon: Icon, href, target, className, style }) {
   const cls = `button-default${className ? ` ${className}` : ""}`;
 
   if (href) {
@@ -12,14 +12,14 @@ export default function Button({ title, Icon: icon, href, target, className, sty
         rel={target === "_blank" ? "noopener noreferrer" : undefined}
         style={style}
       >
-        {title} {icon}
+        {Icon && <Icon/>} {title}
       </a>
     );
   }
 
   return (
     <button className={cls} style={style}>
-      {title} {icon}
+      {Icon && <Icon/>} {title}
     </button>
   );
 }

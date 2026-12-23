@@ -7,6 +7,7 @@ import AboutSection from "./sections/AboutSection";
 import TechnologiesSection from "./sections/TechnologiesSection";
 import ProjectsSection from "./sections/ProjectsSection";
 import FooterSection from "./sections/FooterSection";
+import Maintance from "./sections/Maintance";
 
 export default function App() {
   const [darkMode, setDarkMode] = useState(true);
@@ -20,7 +21,7 @@ export default function App() {
 
   return (
     <>
-      <Header toggleTheme={() => setDarkMode(!darkMode)} darkMode={darkMode} />
+      {/* <Header toggleTheme={() => setDarkMode(!darkMode)} darkMode={darkMode} />
       <main>
         <IntroBar />
         <HeroSection darkMode={darkMode} />
@@ -28,7 +29,8 @@ export default function App() {
         <TechnologiesSection />
         <ProjectsSection />
       </main>
-      <FooterSection />
+      <FooterSection /> */}
+      <Maintance/>
     </>
   );
 }
