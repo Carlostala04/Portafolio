@@ -1,0 +1,53 @@
+.maintance-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.maintance-title {
+  font-size: 3em;
+  font-family: var(--display);
+  transition: text-shadow 0.3s ease;
+}
+
+.maintance-title:hover {
+  text-shadow:
+    0px 5px 10px var(--dark-accent),
+    0px -5px 10px var(--dark-accent-secondary);
+}
+
+.maintance-action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.progress-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+/*Estilos basicos*/
+.progress-container progress {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  height: 16px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+/*Estilos de la parte externa*/
+.progress-container progress::-webkit-progress-bar {
+  background-color: #0000;
+  border-radius: 10px;
+}
+/*Estilos del interior de la barra*/
+.progress-container progress::-webkit-progress-value {
+  background-color: var(--dark-accent);
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
